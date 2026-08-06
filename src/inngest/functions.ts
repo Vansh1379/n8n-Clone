@@ -7,7 +7,7 @@ import { inngest } from "./client";
 import { topologicalSort } from "./utils";
 
 export const executeWorkflow = inngest.createFunction(
-  { id: "execute-workflow" },
+  { id: "execute-workflow" },  
   { event: "workflows/execute.workflow" },
   async ({ event, step }) => {
     const workflowId = event.data.workflowId;
